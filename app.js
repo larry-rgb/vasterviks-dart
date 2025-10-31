@@ -1,0 +1,1 @@
+console.log('Västerviks Dart Sällskap app placeholder');
